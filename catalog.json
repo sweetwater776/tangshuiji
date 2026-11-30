@@ -1,8 +1,17 @@
 {
   "schema": 1,
   "app": "bsts-phone",
-  "latest": "0.40",
+  "latest": "0.41",
   "releases": [
+    {
+      "version": "0.41",
+      "date": "2026-11-30",
+      "dataSchema": 1,
+      "notes": "新增首次使用引导，可跳过并在设置中重新查看。",
+      "file": "releases/0.41.json",
+      "bytes": 596237,
+      "sha256": "516f75315147cd65703f49737d229e23387c47393a125bcf81181377d1cd4018"
+    },
     {
       "version": "0.40",
       "date": "2026-11-30",
