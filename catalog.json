@@ -1,8 +1,17 @@
 {
   "schema": 1,
   "app": "bsts-phone",
-  "latest": "0.38",
+  "latest": "0.39",
   "releases": [
+    {
+      "version": "0.39",
+      "date": "2026-11-30",
+      "dataSchema": 1,
+      "notes": "新增bug反馈入口，可直接打开帖子或复制链接。",
+      "file": "releases/0.39.json",
+      "bytes": 586648,
+      "sha256": "9e35ef83046056a95298ec9fa5cd1e3d34ea0f4f596229f00b4e450bfe39f926"
+    },
     {
       "version": "0.38",
       "date": "2026-11-30",
