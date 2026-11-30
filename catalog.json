@@ -1,8 +1,17 @@
 {
   "schema": 1,
   "app": "bsts-phone",
-  "latest": "0.42",
+  "latest": "0.43",
   "releases": [
+    {
+      "version": "0.43",
+      "date": "2026-11-30",
+      "dataSchema": 1,
+      "notes": "新增设置更新红点和忽略版本；统一时间规则、精简引导并补充更新后同步提醒。",
+      "file": "releases/0.43.json",
+      "bytes": 605759,
+      "sha256": "7c42084a2e44db38087b20b02af2d11ba3952fbfbcb29b4f37f8ed3c84a7c609"
+    },
     {
       "version": "0.42",
       "date": "2026-11-30",
