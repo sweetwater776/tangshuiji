@@ -13,5 +13,28 @@
       "sha256": "7a6ebddb578c04564d0749767469a0a098ecae9f10f310303ccebab3cde2eb3b"
     }
   ],
-  "pets": []
+  "pets": [
+    {
+      "id": "bsts_dragon",
+      "name": "糖水机宠物包-龙",
+      "version": 1,
+      "minPhoneVersion": "0.37",
+      "date": "2026-11-30",
+      "notes": "龙男与龙女，含养成事件、支线、结局及内嵌图片。",
+      "file": "pets/dragon-1.json",
+      "bytes": 1084790,
+      "sha256": "704bd5637a98cbb46a904c56cad3b2c8e5c9133dd4023b2d6fb3dab0799ba192"
+    },
+    {
+      "id": "bsts_phoenix",
+      "name": "糖水机宠物包-凤",
+      "version": 1,
+      "minPhoneVersion": "0.37",
+      "date": "2026-11-30",
+      "notes": "凤男与凤女，含养成事件、支线、结局及内嵌图片。",
+      "file": "pets/phoenix-1.json",
+      "bytes": 1570743,
+      "sha256": "bd2a64bb7f2d8ae22624804217e28f6db07511bc51cd02aeb7e31c1d6da5d159"
+    }
+  ]
 }
