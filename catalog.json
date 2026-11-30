@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "app": "bsts-phone",
+  "latest": "0.37",
+  "releases": [
+    {
+      "version": "0.37",
+      "date": "2026-11-30",
+      "dataSchema": 1,
+      "notes": "新增手动检查更新、宠物包在线下载与历史版本入口。",
+      "file": "releases/0.37.json",
+      "bytes": 584484,
+      "sha256": "7a6ebddb578c04564d0749767469a0a098ecae9f10f310303ccebab3cde2eb3b"
+    }
+  ],
+  "pets": []
+}
