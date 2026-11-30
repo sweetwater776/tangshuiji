@@ -1,8 +1,17 @@
 {
   "schema": 1,
   "app": "bsts-phone",
-  "latest": "0.41",
+  "latest": "0.42",
   "releases": [
+    {
+      "version": "0.42",
+      "date": "2026-11-30",
+      "dataSchema": 1,
+      "notes": "完善使用引导：补充楼层时间、修改规则后的再次同步及底部入口说明，仅首次打开自动显示。",
+      "file": "releases/0.42.json",
+      "bytes": 603975,
+      "sha256": "4dcb81f788b220b40e2a7cd6f1afdc5e6ed27bb5a96a22b411caab7561220e6f"
+    },
     {
       "version": "0.41",
       "date": "2026-11-30",
