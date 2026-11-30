@@ -1,8 +1,17 @@
 {
   "schema": 1,
   "app": "bsts-phone",
-  "latest": "0.45",
+  "latest": "0.46",
   "releases": [
+    {
+      "version": "0.46",
+      "date": "2026-11-30",
+      "dataSchema": 1,
+      "notes": "更新及历史版本操作按钮统一靠右，设置图标更新红点向内调整。",
+      "file": "releases/0.46.json",
+      "bytes": 607763,
+      "sha256": "09b3a0e2b8b26b428b72bbe4d388c639233a02939c6a5e693f79b3a903eee9b5"
+    },
     {
       "version": "0.45",
       "date": "2026-11-30",
