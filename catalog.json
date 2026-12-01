@@ -1,8 +1,17 @@
 {
   "schema": 1,
   "app": "bsts-phone",
-  "latest": "0.47",
+  "latest": "0.48",
   "releases": [
+    {
+      "version": "0.48",
+      "date": "2026-12-01",
+      "dataSchema": 1,
+      "notes": "完善使用引导",
+      "file": "releases/0.48.json",
+      "bytes": 608358,
+      "sha256": "a080f0b856433be88f4dc5689e69e8ec7446b021a28435c2d477e5802032ccd8"
+    },
     {
       "version": "0.47",
       "date": "2026-12-01",
@@ -52,7 +61,7 @@
       "version": "0.42",
       "date": "2026-11-30",
       "dataSchema": 1,
-      "notes": "完善使用引导：补充楼层时间、修改规则后的再次同步及底部入口说明，仅首次打开自动显示。",
+      "notes": "完善使用引导",
       "file": "releases/0.42.json",
       "bytes": 603975,
       "sha256": "4dcb81f788b220b40e2a7cd6f1afdc5e6ed27bb5a96a22b411caab7561220e6f"
@@ -70,7 +79,7 @@
       "version": "0.40",
       "date": "2026-11-30",
       "dataSchema": 1,
-      "notes": "更新保存完成后自动刷新酒馆，更新前提醒保存编辑内容；缩紧宠物图鉴布局。",
+      "notes": "新增更新刷新功能",
       "file": "releases/0.40.json",
       "bytes": 594753,
       "sha256": "827c1545dcc742bcd287e3a41d226e38580424a601ad434a52475e2b1d0990cf"
