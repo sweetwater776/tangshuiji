@@ -1,8 +1,17 @@
 {
   "schema": 1,
   "app": "bsts-phone",
-  "latest": "0.48",
+  "latest": "0.49",
   "releases": [
+    {
+      "version": "0.49",
+      "date": "2026-12-01",
+      "dataSchema": 1,
+      "notes": "- 新增3个国外版应用，完善国内外应用切换。\n- 优化应用界面与使用引导，修复点赞撤回和酒馆输入框同步等问题。",
+      "file": "releases/0.49.json",
+      "bytes": 686618,
+      "sha256": "1b5608ed96860af3b80db603c9971b8acd51f7758ae2e31cfed12261b78b134d"
+    },
     {
       "version": "0.48",
       "date": "2026-12-01",
