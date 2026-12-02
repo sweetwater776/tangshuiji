@@ -1,8 +1,17 @@
 {
   "schema": 1,
   "app": "bsts-phone",
-  "latest": "0.49",
+  "latest": "0.50",
   "releases": [
+    {
+      "version": "0.50",
+      "date": "2026-12-02",
+      "dataSchema": 1,
+      "notes": "优化灵宠养成，更新龙凤养成包，新增兔养成包。",
+      "file": "releases/0.50.json",
+      "bytes": 694532,
+      "sha256": "aca2dee9fc4c9133c238632e5eeec62b8617617d84916ccc6f053821bc53897e"
+    },
     {
       "version": "0.49",
       "date": "2026-12-01",
@@ -125,24 +134,35 @@
     {
       "id": "bsts_dragon",
       "name": "龙",
-      "version": 1,
-      "minPhoneVersion": "0.37",
-      "date": "2026-11-30",
-      "notes": "",
-      "file": "pets/dragon-1.json",
-      "bytes": 1084790,
-      "sha256": "704bd5637a98cbb46a904c56cad3b2c8e5c9133dd4023b2d6fb3dab0799ba192"
+      "version": 3,
+      "minPhoneVersion": "0.50",
+      "date": "2026-12-02",
+      "notes": "20 天养成，立绘按需加载。",
+      "file": "pets/dragon-3.json",
+      "bytes": 159945,
+      "sha256": "24e712d4e4c7736a4984366911616a4f8e3382c602f23423f7fe3d3255565978"
     },
     {
       "id": "bsts_phoenix",
       "name": "凤",
-      "version": 1,
-      "minPhoneVersion": "0.37",
-      "date": "2026-11-30",
-      "notes": "",
-      "file": "pets/phoenix-1.json",
-      "bytes": 1570743,
-      "sha256": "bd2a64bb7f2d8ae22624804217e28f6db07511bc51cd02aeb7e31c1d6da5d159"
+      "version": 3,
+      "minPhoneVersion": "0.50",
+      "date": "2026-12-02",
+      "notes": "20 天养成，立绘按需加载。",
+      "file": "pets/phoenix-3.json",
+      "bytes": 163436,
+      "sha256": "26951bedfbde232c5c1fe1509c45b60eaf9aefd2aa986d74146ad9cf1fb432f4"
+    },
+    {
+      "id": "bsts_rabbit",
+      "name": "兔",
+      "version": 4,
+      "minPhoneVersion": "0.50",
+      "date": "2026-12-02",
+      "notes": "20 天养成，立绘按需加载。",
+      "file": "pets/rabbit-4.json",
+      "bytes": 160693,
+      "sha256": "014236e4376f2e6a3b9e30c1519c921263090d2f9229677a8a308321d10d8596"
     }
   ]
 }
