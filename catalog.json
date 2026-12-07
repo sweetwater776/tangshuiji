@@ -1,8 +1,17 @@
 {
   "schema": 1,
   "app": "bsts-phone",
-  "latest": "0.50",
+  "latest": "0.51",
   "releases": [
+    {
+      "version": "0.51",
+      "date": "2026-12-07",
+      "dataSchema": 1,
+      "notes": "修复 WhatsApp 私聊导致的界面刷新异常。",
+      "file": "releases/0.51.json",
+      "bytes": 702305,
+      "sha256": "4216d59341860cabcd158138efc8dc155308a7b70774a321f621640cd7eadacf"
+    },
     {
       "version": "0.50",
       "date": "2026-12-02",
