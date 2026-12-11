@@ -1,8 +1,17 @@
 {
   "schema": 1,
   "app": "bsts-phone",
-  "latest": "0.52",
+  "latest": "0.53",
   "releases": [
+    {
+      "version": "0.53",
+      "date": "2026-12-12",
+      "notes": "宠物包支持一键更新，优化灵宠立绘和外出动作。",
+      "dataSchema": 1,
+      "file": "releases/0.53.json",
+      "bytes": 708832,
+      "sha256": "118984b8b521551b0723f952d58b745dd9763a380430364ef87dd88dbad96bdf"
+    },
     {
       "version": "0.52",
       "date": "2026-12-12",
@@ -152,35 +161,35 @@
     {
       "id": "bsts_dragon",
       "name": "龙",
-      "version": 3,
+      "version": 4,
       "minPhoneVersion": "0.50",
-      "date": "2026-12-02",
-      "notes": "20 天养成，立绘按需加载。",
-      "file": "pets/dragon-3.json",
-      "bytes": 159945,
-      "sha256": "24e712d4e4c7736a4984366911616a4f8e3382c602f23423f7fe3d3255565978"
+      "date": "2026-12-12",
+      "notes": "更新高清立绘。",
+      "file": "pets/dragon-4.json",
+      "bytes": 159631,
+      "sha256": "48d23f8e0385116150f68bd63dbdef454ed9cad55726cc1f6e55741c1f98c097"
     },
     {
       "id": "bsts_phoenix",
       "name": "凤",
-      "version": 3,
+      "version": 4,
       "minPhoneVersion": "0.50",
-      "date": "2026-12-02",
-      "notes": "20 天养成，立绘按需加载。",
-      "file": "pets/phoenix-3.json",
-      "bytes": 163436,
-      "sha256": "26951bedfbde232c5c1fe1509c45b60eaf9aefd2aa986d74146ad9cf1fb432f4"
+      "date": "2026-12-12",
+      "notes": "更新高清立绘。",
+      "file": "pets/phoenix-4.json",
+      "bytes": 162388,
+      "sha256": "e4d544eef00a9816a3f02ee8554af04ddd5ff67ae298489bf18f9939a246125e"
     },
     {
       "id": "bsts_rabbit",
       "name": "兔",
-      "version": 5,
+      "version": 6,
       "minPhoneVersion": "0.50",
       "date": "2026-12-12",
       "notes": "更新高清立绘。",
-      "file": "pets/rabbit-5.json",
+      "file": "pets/rabbit-6.json",
       "bytes": 160655,
-      "sha256": "0128ee4423ddb6a9aec31d34aa60ef9162c98ca80d51788624305e1f9676ca5a"
+      "sha256": "1809a7d7a1469cd5b49d2f5e2225f56e2610fda21fde7a9a0b51ae8a30c02a10"
     }
   ]
 }
