@@ -1,8 +1,17 @@
 {
   "schema": 1,
   "app": "bsts-phone",
-  "latest": "0.51",
+  "latest": "0.52",
   "releases": [
+    {
+      "version": "0.52",
+      "date": "2026-12-12",
+      "dataSchema": 1,
+      "notes": "优化灵宠立绘，新增行程跳过功能。",
+      "file": "releases/0.52.json",
+      "bytes": 700837,
+      "sha256": "f3e8b49dd448d9152d8d1e897d3920c5c53bc7bd871323ba5f21e4b32cc7b714"
+    },
     {
       "version": "0.51",
       "date": "2026-12-07",
@@ -165,13 +174,13 @@
     {
       "id": "bsts_rabbit",
       "name": "兔",
-      "version": 4,
+      "version": 5,
       "minPhoneVersion": "0.50",
-      "date": "2026-12-02",
-      "notes": "20 天养成，立绘按需加载。",
-      "file": "pets/rabbit-4.json",
-      "bytes": 160693,
-      "sha256": "014236e4376f2e6a3b9e30c1519c921263090d2f9229677a8a308321d10d8596"
+      "date": "2026-12-12",
+      "notes": "更新高清立绘。",
+      "file": "pets/rabbit-5.json",
+      "bytes": 160655,
+      "sha256": "0128ee4423ddb6a9aec31d34aa60ef9162c98ca80d51788624305e1f9676ca5a"
     }
   ]
 }
