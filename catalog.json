@@ -1,8 +1,26 @@
 {
   "schema": 1,
   "app": "bsts-phone",
-  "latest": "0.53",
+  "latest": "0.55",
   "releases": [
+    {
+      "version": "0.55",
+      "date": "2026-12-16",
+      "notes": "新增秘密筹备，更新使用引导。",
+      "dataSchema": 1,
+      "file": "releases/0.55.json",
+      "bytes": 653395,
+      "sha256": "a3950a314cfc243348c75fd626a50eafeefee266f3c6780da54c6f7ecf5add13"
+    },
+    {
+      "version": "0.54",
+      "date": "2026-12-16",
+      "notes": "新增节日提醒和生日填写，优化纪念日与约会提醒。",
+      "dataSchema": 1,
+      "file": "releases/0.54.json",
+      "bytes": 639628,
+      "sha256": "d740b3634cb502623f5cd8cc3edf03975e5e60fbe75f362defae5766fe6fb843"
+    },
     {
       "version": "0.53",
       "date": "2026-12-12",
@@ -161,35 +179,35 @@
     {
       "id": "bsts_dragon",
       "name": "龙",
-      "version": 4,
-      "minPhoneVersion": "0.50",
-      "date": "2026-12-12",
-      "notes": "更新高清立绘。",
-      "file": "pets/dragon-4.json",
-      "bytes": 159631,
-      "sha256": "48d23f8e0385116150f68bd63dbdef454ed9cad55726cc1f6e55741c1f98c097"
+      "version": 5,
+      "minPhoneVersion": "0.54",
+      "date": "2026-12-16",
+      "notes": "新增节日和生日祝福。",
+      "file": "pets/dragon-5.json",
+      "bytes": 160836,
+      "sha256": "91525741d9fc99e6bdfcdc2ba8404c36971ac8346039edde4e1450e285ef7710"
     },
     {
       "id": "bsts_phoenix",
       "name": "凤",
-      "version": 4,
-      "minPhoneVersion": "0.50",
-      "date": "2026-12-12",
-      "notes": "更新高清立绘。",
-      "file": "pets/phoenix-4.json",
-      "bytes": 162388,
-      "sha256": "e4d544eef00a9816a3f02ee8554af04ddd5ff67ae298489bf18f9939a246125e"
+      "version": 5,
+      "minPhoneVersion": "0.54",
+      "date": "2026-12-16",
+      "notes": "新增节日和生日祝福。",
+      "file": "pets/phoenix-5.json",
+      "bytes": 163536,
+      "sha256": "7a6d806118dc253d7263d3e99fe0eedd506608524d30261aaf05f5f08e2d33e8"
     },
     {
       "id": "bsts_rabbit",
       "name": "兔",
-      "version": 6,
-      "minPhoneVersion": "0.50",
-      "date": "2026-12-12",
-      "notes": "更新高清立绘。",
-      "file": "pets/rabbit-6.json",
-      "bytes": 160655,
-      "sha256": "1809a7d7a1469cd5b49d2f5e2225f56e2610fda21fde7a9a0b51ae8a30c02a10"
+      "version": 7,
+      "minPhoneVersion": "0.54",
+      "date": "2026-12-16",
+      "notes": "新增节日和生日祝福。",
+      "file": "pets/rabbit-7.json",
+      "bytes": 161815,
+      "sha256": "fb22bfdb5fadc7b88ff6867eb82e1eb20acdee42e72e1f9c1076bb03268f1389"
     }
   ]
 }
