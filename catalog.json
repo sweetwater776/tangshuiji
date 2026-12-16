@@ -1,8 +1,17 @@
 {
   "schema": 1,
   "app": "bsts-phone",
-  "latest": "0.58",
+  "latest": "0.59",
   "releases": [
+    {
+      "version": "0.59",
+      "date": "2026-12-17",
+      "notes": "精简灵宠重复事件并迁移旧存档，优化部分界面与操作体验。",
+      "dataSchema": 1,
+      "file": "releases/0.59.json",
+      "bytes": 520675,
+      "sha256": "7642859bb8983f9bdd99a316e31ee44eef9d23aaaeae2c6cefbc70e8f0525995"
+    },
     {
       "version": "0.58",
       "date": "2026-12-16",
@@ -206,35 +215,35 @@
     {
       "id": "bsts_dragon",
       "name": "龙",
-      "version": 5,
+      "version": 6,
       "minPhoneVersion": "0.54",
-      "date": "2026-12-16",
-      "notes": "新增节日和生日祝福。",
-      "file": "pets/dragon-5.json",
-      "bytes": 160836,
-      "sha256": "91525741d9fc99e6bdfcdc2ba8404c36971ac8346039edde4e1450e285ef7710"
+      "date": "2026-12-17",
+      "notes": "调整节日祝福内容。",
+      "file": "pets/dragon-6.json",
+      "bytes": 160554,
+      "sha256": "a105cd8721c832abc5cba4e74b07b8b124a1b392558d98b537c82c42117732a1"
     },
     {
       "id": "bsts_phoenix",
       "name": "凤",
-      "version": 5,
+      "version": 6,
       "minPhoneVersion": "0.54",
-      "date": "2026-12-16",
-      "notes": "新增节日和生日祝福。",
-      "file": "pets/phoenix-5.json",
-      "bytes": 163536,
-      "sha256": "7a6d806118dc253d7263d3e99fe0eedd506608524d30261aaf05f5f08e2d33e8"
+      "date": "2026-12-17",
+      "notes": "调整节日祝福内容。",
+      "file": "pets/phoenix-6.json",
+      "bytes": 163299,
+      "sha256": "6ac059c4c753723352a94706ae547b9c23c165568454c162b653cc7250dc60c3"
     },
     {
       "id": "bsts_rabbit",
       "name": "兔",
-      "version": 7,
+      "version": 8,
       "minPhoneVersion": "0.54",
-      "date": "2026-12-16",
-      "notes": "新增节日和生日祝福。",
-      "file": "pets/rabbit-7.json",
-      "bytes": 161815,
-      "sha256": "fb22bfdb5fadc7b88ff6867eb82e1eb20acdee42e72e1f9c1076bb03268f1389"
+      "date": "2026-12-17",
+      "notes": "调整节日祝福内容。",
+      "file": "pets/rabbit-8.json",
+      "bytes": 161557,
+      "sha256": "0ad80afe05111c68ae3d573afc27c52f0fdd357409ac8dfb4f9ca5529dfd86c3"
     }
   ]
 }
