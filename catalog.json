@@ -1,8 +1,17 @@
 {
   "schema": 1,
   "app": "bsts-phone",
-  "latest": "0.56",
+  "latest": "0.57",
   "releases": [
+    {
+      "version": "0.57",
+      "date": "2026-12-16",
+      "notes": "精简日历顶栏和日期选择，优化秘密筹备编辑及使用引导。",
+      "dataSchema": 1,
+      "file": "releases/0.57.json",
+      "bytes": 657697,
+      "sha256": "2d1b70a3e67f1cc5d1fcfeee6705d6282fd34d1ae407e84cd9e83c5f9997dd63"
+    },
     {
       "version": "0.56",
       "date": "2026-12-16",
