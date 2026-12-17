@@ -1,8 +1,17 @@
 {
   "schema": 1,
   "app": "bsts-phone",
-  "latest": "0.59",
+  "latest": "1.0",
   "releases": [
+    {
+      "version": "1.0",
+      "date": "2026-12-17",
+      "notes": "新增可选应用「黑洞」，聊天支持发送附件与收退转账，优化日历符号与图例；移除旧版兼容代码（低于 v0.59 请先在下方历史版本安装 0.59 完成过渡，再更新至 1.0）。",
+      "dataSchema": 2,
+      "file": "releases/1.0.json",
+      "bytes": 554899,
+      "sha256": "9d00f55c2e0bf932c9118849c05628bab2d58be750def21389137ff2d05bf075"
+    },
     {
       "version": "0.59",
       "date": "2026-12-17",
