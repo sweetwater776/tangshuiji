@@ -1,8 +1,17 @@
 {
   "schema": 1,
   "app": "bsts-phone",
-  "latest": "1.3",
+  "latest": "1.4",
   "releases": [
+    {
+      "version": "1.4",
+      "date": "2026-12-19",
+      "notes": "新增灵宠开关和同步提醒，优化灵宠界面、秘密筹备、点赞与转发。",
+      "dataSchema": 2,
+      "file": "releases/1.4.json",
+      "bytes": 598878,
+      "sha256": "5a603d5652c4c2b51a03e12101d9fe5ee3e11fb05d65cb65261c77919ff3dd8a"
+    },
     {
       "version": "1.3",
       "date": "2026-12-19",
