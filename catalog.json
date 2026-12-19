@@ -1,12 +1,21 @@
 {
   "schema": 1,
   "app": "bsts-phone",
-  "latest": "1.6",
+  "latest": "1.7",
   "releases": [
+    {
+      "version": "1.7",
+      "date": "2026-12-20",
+      "notes": "低于 v0.59 请先在下方历史版本安装 v0.59 过渡。\n优化手机提示词和互动草稿，修复私聊别名分成多个会话的问题。更新后请重新同步世界书。",
+      "dataSchema": 2,
+      "file": "releases/1.7.json",
+      "bytes": 607683,
+      "sha256": "c2711e37e0318223dedebb196655219f9df95cdee36d1e2d5289e6c2f774609c"
+    },
     {
       "version": "1.6",
       "date": "2026-12-19",
-      "notes": "低于 v0.59 请先在下方历史版本安装 v0.59 过渡。\n优化灵宠庭院、立绘和对白，新增放弃本轮与清空存档，修复设置配色。",
+      "notes": "优化灵宠庭院、立绘和对白，新增放弃本轮与清空存档，修复设置配色。",
       "dataSchema": 2,
       "file": "releases/1.6.json",
       "bytes": 608805,
