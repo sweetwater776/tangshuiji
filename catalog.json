@@ -1,12 +1,21 @@
 {
   "schema": 1,
   "app": "bsts-phone",
-  "latest": "1.4",
+  "latest": "1.5",
   "releases": [
+    {
+      "version": "1.5",
+      "date": "2026-12-19",
+      "notes": "低于 v0.59 请先在下方历史版本安装 v0.59 过渡。\n转发卡片可直达原文，过榜热搜与已结束直播可回看。同名角色自动匹配头像，世界书优先。",
+      "dataSchema": 2,
+      "file": "releases/1.5.json",
+      "bytes": 604231,
+      "sha256": "80e678bfa6998ec07ecda2c3c4215eb94f4567eedb97558173507e20b60afaea"
+    },
     {
       "version": "1.4",
       "date": "2026-12-19",
-      "notes": "低于 v0.59 请先在下方历史版本安装 v0.59 过渡。\n新增灵宠开关和同步提醒，优化灵宠界面、秘密筹备、点赞与转发。",
+      "notes": "新增灵宠开关和同步提醒，优化灵宠界面、秘密筹备、点赞与转发。",
       "dataSchema": 2,
       "file": "releases/1.4.json",
       "bytes": 598878,
