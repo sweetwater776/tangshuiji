@@ -1,12 +1,21 @@
 {
   "schema": 1,
   "app": "bsts-phone",
-  "latest": "1.7",
+  "latest": "1.8",
   "releases": [
+    {
+      "version": "1.8",
+      "date": "2026-12-20",
+      "notes": "低于 v0.59 请先在下方历史版本安装 v0.59 过渡。\n修复重进聊天后黑洞等设置丢失、搜索结果显示异常，优化聊天解析与灵宠性能。更新后请重新勾选所需应用并同步世界书。",
+      "dataSchema": 2,
+      "file": "releases/1.8.json",
+      "bytes": 598544,
+      "sha256": "0f0fc4b6abf1a1a6c783074b7780ef7cda6e71b4cc6e4d7fed046ad9c48cfe4f"
+    },
     {
       "version": "1.7",
       "date": "2026-12-20",
-      "notes": "低于 v0.59 请先在下方历史版本安装 v0.59 过渡。\n优化手机提示词和互动草稿，修复私聊别名分成多个会话的问题。更新后请重新同步世界书。",
+      "notes": "优化手机提示词和互动草稿，修复私聊别名分成多个会话的问题。更新后请重新同步世界书。",
       "dataSchema": 2,
       "file": "releases/1.7.json",
       "bytes": 607683,
