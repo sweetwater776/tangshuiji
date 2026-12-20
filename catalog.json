@@ -1,12 +1,21 @@
 {
   "schema": 1,
   "app": "bsts-phone",
-  "latest": "1.10",
+  "latest": "1.11",
   "releases": [
+    {
+      "version": "1.11",
+      "date": "2026-12-21",
+      "notes": "低于 v0.59 请先在下方历史版本安装 v0.59 过渡。\n优化旧版规则同步，修复聊天、社交、日历、黑洞和灵宠问题。更新后请重新同步世界书。",
+      "dataSchema": 2,
+      "file": "releases/1.11.json",
+      "bytes": 607498,
+      "sha256": "ddf45dadf385bcc7f0a6558c56947e856784adaf2c740d9b6b25b3dbdc65669b"
+    },
     {
       "version": "1.10",
       "date": "2026-12-20",
-      "notes": "低于 v0.59 请先在下方历史版本安装 v0.59 过渡。\n优化后台运行和长聊天加载，修复翻页、引用和群聊滚动问题。",
+      "notes": "优化后台运行和长聊天加载，修复翻页、引用和群聊滚动问题。",
       "dataSchema": 2,
       "file": "releases/1.10.json",
       "bytes": 603034,
@@ -336,13 +345,13 @@
     {
       "id": "bsts_rabbit",
       "name": "兔",
-      "version": 8,
+      "version": 9,
       "minPhoneVersion": "0.54",
-      "date": "2026-12-17",
-      "notes": "调整节日祝福内容。",
-      "file": "pets/rabbit-8.json",
-      "bytes": 161557,
-      "sha256": "0ad80afe05111c68ae3d573afc27c52f0fdd357409ac8dfb4f9ca5529dfd86c3"
+      "date": "2026-12-21",
+      "notes": "标明会提前结束支线的选项。",
+      "file": "pets/rabbit-9.json",
+      "bytes": 162062,
+      "sha256": "5464e152eed849a1c77ee463f751330edf5198cc65c44aa13ff6d25ae230befc"
     }
   ]
 }
