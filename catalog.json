@@ -1,12 +1,21 @@
 {
   "schema": 1,
   "app": "bsts-phone",
-  "latest": "1.15",
+  "latest": "1.16",
   "releases": [
+    {
+      "version": "1.16",
+      "date": "2026-12-24",
+      "notes": "低于 v0.59 请先在下方历史版本安装 v0.59 过渡。\n黑洞新增三档收录频率，恢复一键随机预约。优化搜索、头像管理与界面。",
+      "dataSchema": 2,
+      "file": "releases/1.16.json",
+      "bytes": 623620,
+      "sha256": "7b0ee9c02897de3b806989507c6c01c3bf8c1c5a001a768a4064b9204797300a"
+    },
     {
       "version": "1.15",
       "date": "2026-12-24",
-      "notes": "低于 v0.59 请先在下方历史版本安装 v0.59 过渡。\n新增黑洞定向预约、头像管理和社交平台搜索。",
+      "notes": "新增黑洞定向预约、头像管理和社交平台搜索。",
       "dataSchema": 2,
       "file": "releases/1.15.json",
       "bytes": 625767,
