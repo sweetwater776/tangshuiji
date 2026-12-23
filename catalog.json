@@ -1,12 +1,21 @@
 {
   "schema": 1,
   "app": "bsts-phone",
-  "latest": "1.14",
+  "latest": "1.15",
   "releases": [
+    {
+      "version": "1.15",
+      "date": "2026-12-24",
+      "notes": "低于 v0.59 请先在下方历史版本安装 v0.59 过渡。\n新增黑洞定向预约、头像管理和社交平台搜索。",
+      "dataSchema": 2,
+      "file": "releases/1.15.json",
+      "bytes": 625767,
+      "sha256": "8d1a5ea0797236b9777f64e56f4449f28ab8b8c0092f66125c2ff9ceae2eeff5"
+    },
     {
       "version": "1.14",
       "date": "2026-12-23",
-      "notes": "低于 v0.59 请先在下方历史版本安装 v0.59 过渡。\n隐藏楼层后，日历、秘密筹备和黑洞记录仍保留，修复提醒与黑洞掉落异常。",
+      "notes": "隐藏楼层后，日历、秘密筹备和黑洞记录仍保留，修复提醒与黑洞掉落异常。",
       "dataSchema": 2,
       "file": "releases/1.14.json",
       "bytes": 607091,
