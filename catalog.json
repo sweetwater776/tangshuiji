@@ -1,12 +1,21 @@
 {
   "schema": 1,
   "app": "bsts-phone",
-  "latest": "1.16",
+  "latest": "1.17",
   "releases": [
+    {
+      "version": "1.17",
+      "date": "2026-12-24",
+      "notes": "低于 v0.59 请先在下方历史版本安装 v0.59 过渡。\n新增主动私聊与建群、聊天记录转发、日历资料管理和黑洞长图分享。",
+      "dataSchema": 2,
+      "file": "releases/1.17.json",
+      "bytes": 644185,
+      "sha256": "fb086322e7fd35848d89dd0a115164d763433d70beb45fd1e3a6ded57f439cd6"
+    },
     {
       "version": "1.16",
       "date": "2026-12-24",
-      "notes": "低于 v0.59 请先在下方历史版本安装 v0.59 过渡。\n黑洞新增三档收录频率，恢复一键随机预约。优化搜索、头像管理与界面。",
+      "notes": "黑洞新增三档收录频率，恢复一键随机预约。优化搜索、头像管理与界面。",
       "dataSchema": 2,
       "file": "releases/1.16.json",
       "bytes": 623620,
