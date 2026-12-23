@@ -1,12 +1,21 @@
 {
   "schema": 1,
   "app": "bsts-phone",
-  "latest": "1.13",
+  "latest": "1.14",
   "releases": [
+    {
+      "version": "1.14",
+      "date": "2026-12-23",
+      "notes": "低于 v0.59 请先在下方历史版本安装 v0.59 过渡。\n隐藏楼层后，日历、秘密筹备和黑洞记录仍保留，修复提醒与黑洞掉落异常。",
+      "dataSchema": 2,
+      "file": "releases/1.14.json",
+      "bytes": 607091,
+      "sha256": "faa35b1f31a3da6f4aa32121e3692b83270300cda3213075c67a9f1817f66639"
+    },
     {
       "version": "1.13",
       "date": "2026-12-22",
-      "notes": "低于 v0.59 请先在下方历史版本安装 v0.59 过渡。\n优化聊天加载和提示词过滤，修复转账、长按和联系人跳转问题。",
+      "notes": "优化聊天加载和提示词过滤，修复转账、长按和联系人跳转问题。",
       "dataSchema": 2,
       "file": "releases/1.13.json",
       "bytes": 607189,
