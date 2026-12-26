@@ -1,12 +1,21 @@
 {
   "schema": 1,
   "app": "bsts-phone",
-  "latest": "1.22",
+  "latest": "1.23",
   "releases": [
+    {
+      "version": "1.23",
+      "date": "2026-12-27",
+      "notes": "低于 v0.59 请先在「历史版本」安装 v0.59。\n幕后消息可收藏、多选存长图，不可转发。",
+      "dataSchema": 2,
+      "file": "releases/1.23.json",
+      "bytes": 660219,
+      "sha256": "65c76445ad2e70a2d2d0949e45269308a1ad3f1e930046d2d1ea9e3dc0960570"
+    },
     {
       "version": "1.22",
       "date": "2026-12-27",
-      "notes": "低于 v0.59 请先在「历史版本」安装 v0.59。\n微信长图保留图片、视频、定位和转发卡片样式。",
+      "notes": "微信长图保留图片、视频、定位和转发卡片样式。",
       "dataSchema": 2,
       "file": "releases/1.22.json",
       "bytes": 659469,
