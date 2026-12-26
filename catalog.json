@@ -1,12 +1,21 @@
 {
   "schema": 1,
   "app": "bsts-phone",
-  "latest": "1.23",
+  "latest": "1.24",
   "releases": [
+    {
+      "version": "1.24",
+      "date": "2026-12-27",
+      "notes": "低于 v0.59 请先在「历史版本」安装 v0.59。\n幕后语音恢复默认收起，微信语音条与单行文字等高。",
+      "dataSchema": 2,
+      "file": "releases/1.24.json",
+      "bytes": 660276,
+      "sha256": "1c8ea2637b5d4c754e0b55f882f836aaf028571cc6e4c321b19bb8e3d4f99b93"
+    },
     {
       "version": "1.23",
       "date": "2026-12-27",
-      "notes": "低于 v0.59 请先在「历史版本」安装 v0.59。\n幕后消息可收藏、多选存长图，不可转发。",
+      "notes": "幕后消息可收藏、多选存长图，不可转发。",
       "dataSchema": 2,
       "file": "releases/1.23.json",
       "bytes": 660219,
