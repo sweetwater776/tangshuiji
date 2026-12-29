@@ -1,12 +1,21 @@
 {
   "schema": 1,
   "app": "bsts-phone",
-  "latest": "1.24",
+  "latest": "1.25",
   "releases": [
+    {
+      "version": "1.25",
+      "date": "2026-12-30",
+      "notes": "低于 v0.59 请先在「历史版本」安装 v0.59。\n私聊、群聊遇到未知消息类型时，按文字显示。",
+      "dataSchema": 2,
+      "file": "releases/1.25.json",
+      "bytes": 660306,
+      "sha256": "a031b9b956c924d58609de5ad54a771cb8b24c31d0d9c02acf3d87f573fedb19"
+    },
     {
       "version": "1.24",
       "date": "2026-12-27",
-      "notes": "低于 v0.59 请先在「历史版本」安装 v0.59。\n幕后语音恢复默认收起，微信语音条与单行文字等高。",
+      "notes": "幕后语音恢复默认收起，微信语音条与单行文字等高。",
       "dataSchema": 2,
       "file": "releases/1.24.json",
       "bytes": 660276,
