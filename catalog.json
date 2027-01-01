@@ -1,12 +1,21 @@
 {
   "schema": 1,
   "app": "bsts-phone",
-  "latest": "1.25",
+  "latest": "1.26",
   "releases": [
+    {
+      "version": "1.26",
+      "date": "2027-01-02",
+      "notes": "低于 v0.59 请先在「历史版本」安装 v0.59。\n修复部分角色卡提示「无法确定脚本归属」及全局、角色正文正则冲突的问题。",
+      "dataSchema": 2,
+      "file": "releases/1.26.json",
+      "bytes": 660072,
+      "sha256": "92a240001c9806b5db90fedb7522b2ad363f53e818d8f58ea870a2119431c824"
+    },
     {
       "version": "1.25",
       "date": "2026-12-30",
-      "notes": "低于 v0.59 请先在「历史版本」安装 v0.59。\n私聊、群聊遇到未知消息类型时，按文字显示。",
+      "notes": "私聊、群聊遇到未知消息类型时，按文字显示。",
       "dataSchema": 2,
       "file": "releases/1.25.json",
       "bytes": 660306,
